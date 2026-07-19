@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Chặn App 5 Phút</string>
+    <string name="accessibility_service_description">Dùng để nhận biết ứng dụng nào đang hiển thị trên màn hình, nhằm tự động thoát ứng dụng bạn đã chọn chặn sau khi dùng liên tục 5 phút. Ứng dụng không đọc, không lưu và không gửi bất kỳ nội dung màn hình nào đi đâu cả.</string>
+
+    <string name="status_accessibility_on">Quyền theo dõi ứng dụng: Đã bật</string>
+    <string name="status_accessibility_off">Bật quyền theo dõi ứng dụng (bắt buộc)</string>
+    <string name="status_battery_on">Tối ưu hoá pin: Đã tắt (tốt)</string>
+    <string name="status_battery_off">Tắt tối ưu hoá pin cho app này</string>
+    <string name="btn_autostart">Cài đặt Tự khởi động (Xiaomi)</string>
+
+    <string name="hint_title">Chọn app cần chặn (tự thoát sau 5 phút dùng liên tục):</string>
+</resources>
