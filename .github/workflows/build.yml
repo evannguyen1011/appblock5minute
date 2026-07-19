@@ -1,9 +1,8 @@
-# build
 name: Build APK
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
   workflow_dispatch:
 
 jobs:
